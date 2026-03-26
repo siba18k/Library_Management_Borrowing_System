@@ -1,0 +1,9 @@
+C:\Users\Thokozani\Desktop\BIT\DSW03A1 TUT\2026\Library Book Borrowing System\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.BusinessLogic.dll
+C:\Users\Thokozani\Desktop\BIT\DSW03A1 TUT\2026\Library Book Borrowing System\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.BusinessLogic.pdb
+C:\Users\Thokozani\Desktop\BIT\DSW03A1 TUT\2026\Library Book Borrowing System\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.DataAccess.dll
+C:\Users\Thokozani\Desktop\BIT\DSW03A1 TUT\2026\Library Book Borrowing System\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.DataAccess.pdb
+C:\Users\Thokozani\Desktop\BIT\DSW03A1 TUT\2026\Library Book Borrowing System\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\Thokozani\Desktop\BIT\DSW03A1 TUT\2026\Library Book Borrowing System\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\Thokozani\Desktop\BIT\DSW03A1 TUT\2026\Library Book Borrowing System\DSW03A1.BusinessLogic\obj\Debug\DSW03A1..BCCDC20F.Up2Date
+C:\Users\Thokozani\Desktop\BIT\DSW03A1 TUT\2026\Library Book Borrowing System\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.dll
+C:\Users\Thokozani\Desktop\BIT\DSW03A1 TUT\2026\Library Book Borrowing System\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.pdb
